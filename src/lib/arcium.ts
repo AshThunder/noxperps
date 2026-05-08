@@ -107,9 +107,7 @@ export async function checkLiquidationPrivately(
 
   const nonceBN = new anchor.BN(deserializeLE(nonce).toString());
 
-  const idl = (
-    await import("../../noxperps-program/target/idl/noxperps_program.json")
-  ).default as anchor.Idl;
+  const idl = (await import("./idl.json")).default as anchor.Idl;
 
   const program = new anchor.Program(idl, provider);
 
@@ -167,9 +165,7 @@ export async function revealPnl(
 
   const nonceBN = new anchor.BN(deserializeLE(nonce).toString());
 
-  const idl = (
-    await import("../../noxperps-program/target/idl/noxperps_program.json")
-  ).default as anchor.Idl;
+  const idl = (await import("./idl.json")).default as anchor.Idl;
 
   const program = new anchor.Program(idl, provider);
 
