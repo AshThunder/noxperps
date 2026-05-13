@@ -61,7 +61,6 @@ Unrealized PnL is shown as sealed until the trader explicitly requests a reveal.
 | Key                       | Value                                          |
 | ------------------------- | ---------------------------------------------- |
 | Program name              | `noxperps_program`                             |
-| Program ID                | `8RK5m1rte3iKwJ2eJxoLXaxMmYyq3moAaTov72KqtgdG` |
 | Network                   | Solana Devnet                                  |
 | Arcium cluster offset     | `456`                                          |
 
